@@ -2,7 +2,7 @@
 
 ## Project Name
 
-**CareerFlow**: a MERN job-application tracker.
+**CareerFlow**: A MERN job-application tracker.
 
 ## Description
 
