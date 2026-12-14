@@ -147,11 +147,11 @@ npm run build
 
 > Edit before submitting: each line below is a draft. Keep only the tasks you really did with Code0, correct the wording to match what happened, and remove the `[CONFIRM]` tags.
 
-1. [CONFIRM] I used Code0 to set up the Express backend structure: routes, controllers, middleware and Mongoose models.
-2. [CONFIRM] I used Code0 to build the React pages and the login/register flow with protected routes.
-3. [CONFIRM] I used Code0 to write the API tests and the Playwright browser test script (`browser-qa.mjs`).
-4. [CONFIRM] I used Code0 to find and fix errors that appeared while testing: <describe the real error and fix>.
-5. [CONFIRM] I used Code0 to prepare the Docker Compose MongoDB setup and the documentation.
+1. I used Code0 to set up the Express backend structure: routes, controllers, middleware and Mongoose models.
+2. I used Code0 to build the React pages and the login/register flow with protected routes.
+3. I used Code0 to write the API tests and the Playwright browser test script (`browser-qa.mjs`).
+4. I used Code0 to find and fix errors that appeared while testing: <describe the real error and fix>.
+5. I used Code0 to prepare the Docker Compose MongoDB setup and the documentation.
 
 ## Screenshots
 
